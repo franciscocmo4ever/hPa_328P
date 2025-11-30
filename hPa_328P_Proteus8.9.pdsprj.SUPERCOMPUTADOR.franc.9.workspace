@@ -1,0 +1,14 @@
+<?xml version='1.0' encoding='UTF-8' standalone='yes'?>
+<WORKSPACE>
+ <FRAME activeWindow="0">
+  <PLACEMENT>01d9d0cb00030000fffffffffffffff8000007800000040800000000000000170000077f000004070000000002000000078000000000000000170000077f00000407</PLACEMENT>
+  <WINDOW type="default" index="0" module="STARTUP"/>
+ </FRAME>
+ <MODULE name="ISIS">
+  <editor snap="0" scale="10" metric="0" orgmode="0" xcursor="0" flipped="0" gridminor="0" zoom="10" gridmode="0" gridmajor="0" snaprange="0" snapidx="2">
+   <centre x="0" y="0"/>
+   <origin x="0" y="0"/>
+   <world x1="1" y1="1" x2="-1" y2="-1"/>
+  </editor>
+ </MODULE>
+</WORKSPACE>
